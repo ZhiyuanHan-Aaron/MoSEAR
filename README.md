@@ -5,14 +5,32 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2508.01181-b31b1b.svg)](https://arxiv.org/abs/2508.01181)
 [![Conference](https://img.shields.io/badge/ACM%20MM-2025-blue)](https://2025.acmmm.org/)
-[![License](https://img.shields.io/badge/License-BSD%203--Clause-green.svg)](./LICENSE.md)
+
 
 </div>
+
+---
+
+## 📑 Table of Contents
+
+- [News](#-news)
+- [Overview](#-overview)
+- [CA-MER Benchmark](#-ca-mer-benchmark)
+- [MoSEAR Framework](#-mosear-framework)
+- [Setup](#%EF%B8%8F-setup)
+- [Training](#-training)
+- [Inference & Evaluation](#-inference--evaluation)
+- [Acknowledgements](#-acknowledgements)
+- [Citation](#%EF%B8%8F-citation)
+- [License](#-license)
+- [Contact](#-contact)
+
+---
 
 ## 📢 News
 - **[2024.10]** 🚀 Code and CA-MER benchmark released!
 - **[2025.06]** 🎉 Our paper has been accepted by **ACM MM 2025** and recommended for **Oral Presentation**!
-
+ 
 
 ## 🚀 Overview
 
@@ -260,7 +278,8 @@ If you find our work helpful, please consider citing:
 
 ## 📜 License
 
-This project is licensed under the [BSD 3-Clause License](./LICENSE.md).
+This project is released under the **BSD 3-Clause License**. See [LICENSE.md](./LICENSE.md) for details.
+
 
 ---
 
