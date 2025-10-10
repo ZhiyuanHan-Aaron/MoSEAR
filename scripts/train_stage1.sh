@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=2,3,4,5 torchrun  --master_port 25677 --nproc-per-node 4 train.py --cfg-path train_configs/stage1_finetune.yaml

@@ -1,0 +1,45 @@
+model:
+  arch: minigpt_v2
+  model_type: pretrain
+  max_txt_len: 500
+  end_sym: "</s>"
+  low_resource: False
+  prompt_template: '[INST] {} [/INST]'
+  llama_model: "/data/hanzy/huggingface/Llama-2-7b-chat-hf"
+  ckpt: ""  #your model
+  lora_r: 64
+  lora_alpha: 16
+  visual_mask: False
+  audio_mask: False
+  choose_lora_config: 'SM3LoraConfig'
+  attention_vis: False
+
+datasets:    
+  feature_face_caption:  
+    batch_size: 1
+    vis_processor:
+      train:
+        name: "blip2_image_train"
+        image_size: 448
+    text_processor:
+      train:
+        name: "blip_caption"
+    sample_ratio: 30
+
+evaluation_datasets:
+  feature_face_caption:
+    # eval_file_path: MoSEAR/eval_file/EMER_322_list.txt # MER2023
+    # eval_file_path:  MoSEAR/eval_file/video-aligned.txt # video-aligned
+    eval_file_path:  MoSEAR/eval_file/audio_aligned.txt
+    # eval_file_path:  MoSEAR/eval_file/audio_aligned.txt
+    img_path:  #your MER video files
+
+
+
+    max_new_tokens: 500
+    batch_size: 1
+
+run:
+  task: image_text_pretrain
+  name: minigptv2_evaluation
+  save_path: 

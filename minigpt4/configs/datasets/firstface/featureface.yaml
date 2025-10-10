@@ -1,0 +1,9 @@
+datasets:
+  feature_face_caption:
+    data_type: images
+    
+    build_info:
+      image_path: /data/hanzy/dataset/MER/test3 #your video files(MER dataset,see in Emotion-LLaMA repo)
+
+      ann_path: /data/hanzy/dataset/MER/MERR_fine_grained.txt
+

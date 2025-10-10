@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=5 torchrun --master_port 29501  --nproc-per-node 1 eval_emotion_EMER.py --cfg-path eval_configs/eval_emotion_EMER.yaml

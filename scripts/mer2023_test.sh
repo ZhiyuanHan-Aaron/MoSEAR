@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=5 torchrun --master_port 25670 --nproc_per_node 1 eval_emotion.py --cfg-path eval_configs/eval_emotion.yaml --dataset feature_face_caption

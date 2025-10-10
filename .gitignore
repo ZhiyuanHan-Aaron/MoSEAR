@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model checkpoints (large files)
+checkpoints/**/*.pth
+checkpoints/**/*.bin
+checkpoints/**/*.safetensors
+*.pth
+*.bin
+*.safetensors
+
+# Keep directory structure but ignore model files
+!checkpoints/.gitkeep
+
+# Dataset and features
+data/download/
+data/filtered_all/
+data/merge/
+data/read/
+data/GPT_filter/
+data/wrong_video/
+*.npy
+*.npz
+
+# Extracted features
+feature_extract/list_files/
+*.pkl
+*.pickle
+
+# Logs and outputs
+*.log
+logs/
+outputs/
+results/
+
+# Temporary files
+*.tmp
+*.temp
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.wav
+*.mp3
+
+# Keep example images
+!images/*.png
+!images/*.jpg
+!MERR/images/*.png
+!MERR/images/*.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+
