@@ -1,5 +1,4 @@
-# MoSEAR: Multimodal Emotion Reasoning
-## Benchmarking and Bridging Emotion Conflicts for Multimodal Emotion Reasoning
+# Benchmarking and Bridging Emotion Conflicts for Multimodal Emotion Reasoning
 
 <div align="center">
 
