@@ -4,7 +4,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2508.01181-b31b1b.svg)](https://arxiv.org/abs/2508.01181)
 [![Conference](https://img.shields.io/badge/ACM%20MM-2025-blue)](https://2025.acmmm.org/)
-
+[![Model](https://img.shields.io/badge/🤗%20HuggingFace-Model-yellow)](https://huggingface.co/AaronHan/MoSEAR)
 
 </div>
 
@@ -189,7 +189,7 @@ bash scripts/train_stage2.sh
 ## 🧪 Inference & Evaluation
 
 ### Model Checkpoints
-Download our trained models: [Coming Soon]
+Download our trained models: [🤗 Hugging Face](https://huggingface.co/AaronHan/MoSEAR)
 
 ### MER2023 Evaluation
 Evaluate emotion recognition performance on MER2023:
