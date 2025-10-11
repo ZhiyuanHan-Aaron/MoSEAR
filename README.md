@@ -2,9 +2,11 @@
 
 <div align="center">
 
+[![Project Page](https://img.shields.io/badge/Project-Page-green?logo=googlechrome)](https://zhiyuanhan-aaron.github.io/MoSEAR-page/)
 [![arXiv](https://img.shields.io/badge/arXiv-2508.01181-b31b1b.svg)](https://arxiv.org/abs/2508.01181)
 [![Conference](https://img.shields.io/badge/ACM%20MM-2025-blue)](https://2025.acmmm.org/)
 [![Model](https://img.shields.io/badge/🤗%20HuggingFace-Model-yellow)](https://huggingface.co/AaronHan/MoSEAR)
+[![YouTube](https://img.shields.io/badge/YouTube-Video-red?logo=youtube)](https://www.youtube.com/watch?v=zkI9cYC5v08)
 
 </div>
 

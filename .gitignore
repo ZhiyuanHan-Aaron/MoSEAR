@@ -76,3 +76,6 @@ results/
 .DS_Store
 Thumbs.db
 
+# Project website (hosted separately)
+docs/
+
